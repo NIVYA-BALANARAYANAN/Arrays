@@ -68,7 +68,7 @@ console.log(flatarr1); // [ 1, 2, 3 ] reduced two depths
 // slice- slices out a piece of an array
 let p=[3,6,9,12,15];
 let q=p.slice(2,4);
-console.log(q); // [ 9, 12 ] returns values of index 2,3
+console.log(q); // [ 9, 12 ] returns values of index 2 and 3 excluding 4
 
 //splice- adds new items to an array by removing old elements
 let elem=[20,40,60,80,100,120,140];
@@ -84,7 +84,4 @@ console.log(newarr); // 4
 //map- creates a new array by performing a function on each array element
 let ele=[1,2,3,4,5]
 let ele1=ele.map((x) => x*2)
-console.log(ele1);
- 
-
-
+console.log(ele1); // [ 2, 4, 6, 8, 10 ]
